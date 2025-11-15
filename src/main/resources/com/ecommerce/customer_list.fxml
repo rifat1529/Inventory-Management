@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.ecommerce.controller.CustomerListController"
+           style="-fx-background-color: linear-gradient(to bottom, #eef2f3, #d9e4ec);">
+
+    <VBox spacing="20" alignment="CENTER" maxWidth="700" style="-fx-background-color: white; -fx-padding: 30; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 10, 0, 0, 5);">
+
+        <!-- Title -->
+        <Label text="📋 Customer Details" textAlignment="CENTER">
+            <font>
+                <Font name="Segoe UI Bold" size="22.0"/>
+            </font>
+            <textFill>
+                <Color red="0.2" green="0.3" blue="0.5"/>
+            </textFill>
+            <effect>
+                <DropShadow radius="2" offsetY="2" color="#888888"/>
+            </effect>
+        </Label>
+
+        <!-- Table -->
+        <TableView fx:id="customerTable" prefWidth="650" prefHeight="350"
+                   style="-fx-background-color: white; -fx-border-radius: 8px; -fx-background-radius: 8px;">
+            <columns>
+                <TableColumn fx:id="idColumn" text="ID" prefWidth="100" style="-fx-alignment: CENTER;"/>
+                <TableColumn fx:id="nameColumn" text="Username" prefWidth="275" style="-fx-alignment: CENTER-LEFT;"/>
+                <TableColumn fx:id="phoneColumn" text="Phone Number" prefWidth="275" style="-fx-alignment: CENTER-LEFT;"/>
+            </columns>
+        </TableView>
+
+        <!-- Back Button -->
+        <Button text="⬅ Back"
+                onAction="#handleBack"
+                prefWidth="150" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #3498db, #6dd5fa); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;"
+        >
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+    </VBox>
+</StackPane>

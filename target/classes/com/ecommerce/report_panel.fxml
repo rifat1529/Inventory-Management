@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ecommerce.controller.CustomerReportController"
+      style="-fx-background-color: linear-gradient(to bottom right, #f0f4f8, #dfe9f3); -fx-padding: 30;">
+
+    <Label text="Report Generation"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+
+
+    <VBox spacing="10" alignment="CENTER">
+        <TextField fx:id="CustomerName" promptText="Enter Customer Name"
+                   style="-fx-pref-width: 300; -fx-background-radius: 6px; -fx-padding: 8;" />
+        <TextField fx:id="PhoneNumber" promptText="Enter Phone Number"
+                   style="-fx-pref-width: 300; -fx-background-radius: 6px; -fx-padding: 8;" />
+        <ChoiceBox fx:id="formatchoicebox" style="-fx-pref-width: 300;"/>
+    </VBox>
+    <Button onAction="#handleCustomerReport" text="Generate Report"
+            style="-fx-font-size: 14px; -fx-padding: 8 16; -fx-background-color: #007bff; -fx-text-fill: white; -fx-background-radius: 8px;" />
+
+    <Button onAction="#handleBack" text="🔙 Back to Control Panel"
+            style="-fx-font-size: 14px; -fx-padding: 8 16; -fx-background-color: #007bff; -fx-text-fill: white; -fx-background-radius: 8px;" />
+    <Label fx:id="errorLabel" style="-fx-font-size: 12px;" textFill="RED" />
+</VBox>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.12"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.ecommerce.controller.ControlPanelController"
+           style="-fx-background-color: linear-gradient(to bottom, #f0f4f8, #d9e4ec);">
+
+    <!-- Center Card -->
+    <VBox alignment="CENTER" spacing="15" maxWidth="350" style="-fx-background-color: white; -fx-background-radius: 15; -fx-padding: 30; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);">
+
+        <!-- Title -->
+        <Label text="Control Panel" textAlignment="CENTER">
+            <font>
+                <Font name="Segoe UI Bold" size="22.0"/>
+            </font>
+            <textFill>
+                <Color red="0.2" green="0.2" blue="0.5"/>
+            </textFill>
+        </Label>
+
+        <!-- Buttons with modern gradient style -->
+        <Button fx:id="viewProductsButton" onAction="#handleViewProducts" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #56ab2f, #a8e063); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="🛍 Place Order">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+        <Button fx:id="viewCustomersButton" onAction="#handleViewCustomers" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #2196F3, #6dd5fa); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="👤 View Customers">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+        <Button fx:id="viewOrdersButton" onAction="#handleViewOrders" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #f7971e, #ffd200); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="📦 View Orders">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+        <Button fx:id="addExistingProductButton" onAction="#handleAddExistingProduct" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #3a72b7, #6fa3ef); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="➕ Add Existing Product">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+        <Button fx:id="addProductButton" onAction="#handleAddProduct" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #8e2de2, #4a00e0); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="➕ Add New Product">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+        <Button onAction="#handleBackup" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #ff758c, #ff7eb3); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="Backup Database">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+        <Button onAction="#handleRestore" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #11998e, #38ef7d); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="Restore Database">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+        <Button fx:id="backButton" onAction="#handleBack" prefWidth="250" prefHeight="40"
+                style="-fx-background-color: linear-gradient(to right, #f85032, #e73827); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;" text="🔙 Back">
+            <effect>
+                <DropShadow radius="3" offsetY="2" color="#555555"/>
+            </effect>
+        </Button>
+
+    </VBox>
+</StackPane>
